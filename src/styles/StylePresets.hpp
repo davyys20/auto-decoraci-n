@@ -14,7 +14,9 @@ struct StyleConfig {
     bool generateTriggers = true;
     bool decorateWholeLevel = false; // false = solo selección; true = todo el nivel
     int baseEditorLayer = 1;         // Capa base del editor para no mezclar con el layout
-    ccColor3B primaryColor = { 0, 220, 255 };
-    ccColor3B secondaryColor = { 255, 40, 140 };
-    ccColor3B glowColor = { 0, 255, 255 };
+    cocos2d::ccColor3B primaryColor = { 0, 220, 255 };
+    cocos2d::ccColor3B secondaryColor = { 255, 40, 140 };
+    cocos2d::ccColor3B glowColor = { 0, 255, 255 };
 };
+
+StyleConfig getPresetConfig(DecoStyle style);
